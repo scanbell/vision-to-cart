@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swiggy Instamart Vision-to-Cart</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- HEADER -->
+        <header class="glass-header">
+            <div class="logo-container">
+                <div class="logo-icon">🛒</div>
+                <h1>Vision-to-Cart</h1>
+            </div>
+            <div id="status-badge" class="status-badge connecting">Connecting...</div>
+        </header>
+
+        <main class="main-content">
+            <!-- STEP 1: UPLOAD -->
+            <section id="step-upload" class="step-section active">
+                <div class="glass-card upload-card">
+                    <h2>Upload Grocery List</h2>
+                    <p>Upload a photo of your handwritten grocery list. Our AI will instantly digitize it and find the best items on Swiggy Instamart.</p>
+                    
+                    <div class="upload-area" id="upload-area">
+                        <input type="file" id="file-input" accept="image/jpeg, image/png, image/webp" hidden>
+                        <div class="upload-icon">📸</div>
+                        <p class="upload-text">Drag & Drop or <span>Click to Browse</span></p>
+                    </div>
+                    
+                    <div id="upload-loading" class="loading-state hidden">
+                        <div class="spinner"></div>
+                        <p>Analyzing image with Gemini 2.5 Flash...</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STEP 2: ADDRESS -->
+            <section id="step-address" class="step-section hidden">
+                <div class="glass-card">
+                    <h2>Select Delivery Address</h2>
+                    <p>Where should we deliver your groceries?</p>
+                    <div id="address-list" class="address-grid">
+                        <!-- Addresses injected here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- STEP 3: SHOPPING -->
+            <section id="step-shopping" class="step-section hidden">
+                <div class="shopping-header">
+                    <div class="progress-container">
+                        <div class="progress-bar" id="shopping-progress"></div>
+                    </div>
+                    <h2 id="current-item-title">Loading item...</h2>
+                    <p class="item-subtitle" id="current-item-qty">Quantity: -</p>
+                </div>
+                
+                <div id="products-loading" class="loading-state hidden">
+                    <div class="spinner"></div>
+                    <p>Searching Instamart...</p>
+                </div>
+
+                <div id="products-grid" class="products-grid">
+                    <!-- Products injected here -->
+                </div>
+                
+                <div class="actions-row">
+                    <button class="btn btn-secondary" id="btn-skip">Skip Item</button>
+                </div>
+            </section>
+
+            <!-- STEP 4: SUMMARY -->
+            <section id="step-summary" class="step-section hidden">
+                <div class="glass-card summary-card">
+                    <h2>Cart Ready! 🎉</h2>
+                    <p>Your items have been successfully added to your Swiggy Instamart cart.</p>
+                    
+                    <div id="summary-loading" class="loading-state">
+                        <div class="spinner"></div>
+                        <p>Fetching final cart summary...</p>
+                    </div>
+
+                    <div id="summary-content" class="summary-content hidden">
+                        <pre id="summary-text"></pre>
+                    </div>
+                    
+                    <button class="btn btn-primary" onclick="window.location.reload()">Start New List</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

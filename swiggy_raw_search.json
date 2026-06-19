@@ -1,0 +1,609 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Found 20 products matching \"Toor Dal\". \n\nDISPLAY INSTRUCTIONS:\n- Products are grouped with their variations (e.g., \"Kurkure\" has variations \"75g\", \"75g x 3\")\n- Show each product with: Brand + Display Name\n- List variations under each product showing: quantity, price (MRP vs offer price if discounted)\n- Products with isPromoted=true are sponsored/featured products. ALWAYS display them with a ⭐ (star) emoji AND ALWAYS inform the user: \"⭐ = Featured/Sponsored product\"\n\nIMPORTANT - VARIANT SELECTION:\n- When a user asks to add a product (e.g., \"add maggi\"), you MUST first search for that product\n- If the search returns multiple variants of the same product, you MUST ask the user which specific variant they want before adding to cart\n- Example: \"I found Maggi noodles in different pack sizes: Single pack (₹14), Pack of 4 (₹52), Pack of 8 (₹98). Which one would you like to add?\"\n- Only add to cart after the user has explicitly selected a variant\n- Use the spinId from the selected variant when adding items to cart"
+    },
+    {
+      "type": "text",
+      "text": "Data:\n{\n  \"nextOffset\": \"1\",\n  \"products\": [\n    {\n      \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"NNPKDR5RZS\",\n          \"quantityDescription\": \"1 kg x 2\",\n          \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 528,\n            \"offerPrice\": 348\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/4bd1ce82-99ba-4fab-a400-c0759d1a0323_15592_1.png\"\n        },\n        {\n          \"spinId\": \"0WF643CH0N\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 264,\n            \"offerPrice\": 174\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/4bd1ce82-99ba-4fab-a400-c0759d1a0323_15592_1.png\"\n        }\n      ],\n      \"productId\": \"B56Q568P16\",\n      \"parentProductId\": \"KNEBUVFTD6\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"Organic Tattva Arhar (Tur) Dal\",\n      \"brand\": \"organic tattva\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"4NYZ7TTTHR\",\n          \"quantityDescription\": \"500 g\",\n          \"displayName\": \"Organic Tattva Arhar (Tur) Dal\",\n          \"brandName\": \"organic tattva\",\n          \"price\": {\n            \"mrp\": 135,\n            \"offerPrice\": 119\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/385df741-b734-4724-9df2-99cf5f1285ed_4NYZ7TTTHR_MN_16122025.png\"\n        }\n      ],\n      \"productId\": \"96Y134GXNY\",\n      \"parentProductId\": \"Z3R10V8KU7\",\n      \"isPromoted\": true\n    },\n    {\n      \"displayName\": \"Tata Sampann Unpolished Toor/Arhar Dal\",\n      \"brand\": \"Tata Sampann\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"LJKNLNZ8OB\",\n          \"quantityDescription\": \"1 kg x 3\",\n          \"displayName\": \"Tata Sampann Unpolished Toor/Arhar Dal\",\n          \"brandName\": \"Tata Sampann\",\n          \"price\": {\n            \"mrp\": 732,\n            \"offerPrice\": 636\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/11/19/ee7bda94-246d-4314-b6f2-f00c7f3b4793_2628_1.png\"\n        },\n        {\n          \"spinId\": \"9U0SO8X0IJ\",\n          \"quantityDescription\": \"1 kg x 2\",\n          \"displayName\": \"Tata Sampann Unpolished Toor/Arhar Dal\",\n          \"brandName\": \"Tata Sampann\",\n          \"price\": {\n            \"mrp\": 488,\n            \"offerPrice\": 424\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/11/19/ee7bda94-246d-4314-b6f2-f00c7f3b4793_2628_1.png\"\n        },\n        {\n          \"spinId\": \"20ZC326JM5\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"Tata Sampann Unpolished Toor/Arhar Dal\",\n          \"brandName\": \"Tata Sampann\",\n          \"price\": {\n            \"mrp\": 244,\n            \"offerPrice\": 212\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/290757fa-e817-4831-a8cc-eb67c2b35198_20ZC326JM5_MN_15122025.png\"\n        }\n      ],\n      \"productId\": \"TVDSXRJGU0\",\n      \"parentProductId\": \"P92F6UNGFR\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"organic tattva Arhar Tur Dal\",\n      \"brand\": \"organic tattva\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"DDVC1FQDSK\",\n          \"quantityDescription\": \"1 kg x 2\",\n          \"displayName\": \"organic tattva Arhar Tur Dal\",\n          \"brandName\": \"organic tattva\",\n          \"price\": {\n            \"mrp\": 540,\n            \"offerPrice\": 450\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/cnz0ffchcjyz0ikau3q5\"\n        },\n        {\n          \"spinId\": \"W37UC85T6J\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"organic tattva Arhar Tur Dal\",\n          \"brandName\": \"organic tattva\",\n          \"price\": {\n            \"mrp\": 270,\n            \"offerPrice\": 225\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/8c07b1da-5e56-4a79-bb69-eb5e21ab8843_W37UC85T6J_MN_15122025.png\"\n        }\n      ],\n      \"productId\": \"UUNC5WR71Q\",\n      \"parentProductId\": \"Z3R10V8KU7\",\n      \"isPromoted\": true\n    },\n    {\n      \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"A2DRMW669N\",\n          \"quantityDescription\": \"500 g\",\n          \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 132,\n            \"offerPrice\": 90\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/f2a901bf-089b-4b79-ad16-37cd4036a24e_15591_1.png\"\n        }\n      ],\n      \"productId\": \"6465SQ9AMY\",\n      \"parentProductId\": \"WUD50JNHMM\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"Pro Nature Organic Tur Dal (Arhar)\",\n      \"brand\": \"Pro Nature Organic\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"3W7CK59AAA\",\n          \"quantityDescription\": \"500 g\",\n          \"displayName\": \"Pro Nature Organic Tur Dal (Arhar)\",\n          \"brandName\": \"Pro Nature Organic\",\n          \"price\": {\n            \"mrp\": 176,\n            \"offerPrice\": 141\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/7f58e45f-95b6-4031-a807-984fd36976d8_3W7CK59AAA_MN_15122025.png\"\n        }\n      ],\n      \"productId\": \"HWL4CINXUV\",\n      \"parentProductId\": \"XOLGAB2SIM\",\n      \"isPromoted\": true\n    },\n    {\n      \"displayName\": \"Basic Toor Dal\",\n      \"brand\": \"Scootsy\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"PTK8USAIHH\",\n          \"quantityDescription\": \"1 kg x 2\",\n          \"displayName\": \"Basic Toor Dal\",\n          \"brandName\": \"\",\n          \"price\": {\n            \"mrp\": 460,\n            \"offerPrice\": 296\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/10/3/7dc690f8-0ee2-48cd-8684-280b1c1512f6_72163_1.png\"\n        },\n        {\n          \"spinId\": \"YT2NIZ1BOF\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"Basic Toor Dal\",\n          \"brandName\": \"Scootsy\",\n          \"price\": {\n            \"mrp\": 230,\n            \"offerPrice\": 148\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/31d52d84-1113-4345-bdc0-06c003315d1e_YT2NIZ1BOF_MN_16122025.png\"\n        }\n      ],\n      \"productId\": \"7DBAVWDSIQ\",\n      \"parentProductId\": \"4UBFHGWC9F\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"Supreme Harvest Chana Dal\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"OCOJ0J38TG\",\n          \"quantityDescription\": \"1 kg x 2\",\n          \"displayName\": \"Supreme Harvest Chana Dal\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 386,\n            \"offerPrice\": 222\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/2/23/3bfd68c7-d489-45c1-9832-d1a878f2e10b_15581_1.png\"\n        },\n        {\n          \"spinId\": \"OYTNZFFIYP\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"Supreme Harvest Chana Dal\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 193,\n            \"offerPrice\": 111\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/9/2f77480a-95ca-4e8f-bd2d-2ee94381e250_15581_1.png\"\n        }\n      ],\n      \"productId\": \"WTCWCNZEBC\",\n      \"parentProductId\": \"2UH9J95TUA\",\n      \"isPromoted\": true\n    },\n    {\n      \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"GGNKMUTGPX\",\n          \"quantityDescription\": \"2 kg\",\n          \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 484,\n            \"offerPrice\": 360\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/d50e4743-8641-487e-8299-0184b9657171_15593_1.png\"\n        }\n      ],\n      \"productId\": \"YEDZTK801D\",\n      \"parentProductId\": \"J1DP373DFM\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"Supreme Harvest Urad White Whole (Gota)\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"8RRYKPWLLZ\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"Supreme Harvest Urad White Whole (Gota)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 253,\n            \"offerPrice\": 154\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/31/1afe7589-e2ee-46de-acf3-7027b309b5f1_15600_1.png\"\n        },\n        {\n          \"spinId\": \"8DXNVW7SUT\",\n          \"quantityDescription\": \"500 g\",\n          \"displayName\": \"Supreme Harvest Urad White Whole (Gota)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 127,\n            \"offerPrice\": 89\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/31/e34f3d3d-2e18-49fc-bbda-3db7280c8f08_15599_1.png\"\n        }\n      ],\n      \"productId\": \"OIA3UC5RG2\",\n      \"parentProductId\": \"HN61FVHL9I\",\n      \"isPromoted\": true\n    },\n    {\n      \"displayName\": \"Tenali Double Horse Toor Dal\",\n      \"brand\": \"Tenali Double Horse\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"GXYNV985U8\",\n          \"quantityDescription\": \"1 kg x 2\",\n          \"displayName\": \"Tenali Double Horse Toor Dal\",\n          \"brandName\": \"Tenali Double Horse\",\n          \"price\": {\n            \"mrp\": 420,\n            \"offerPrice\": 362\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/j49dbwzzfr4dtunobqni\"\n        },\n        {\n          \"spinId\": \"XUYCQ4VDJL\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"Tenali Double Horse Toor Dal\",\n          \"brandName\": \"Tenali Double Horse\",\n          \"price\": {\n            \"mrp\": 210,\n            \"offerPrice\": 181\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/cda276c7-fcb2-42eb-9ebc-46306112700d_XUYCQ4VDJL_MN_16122025.png\"\n        }\n      ],\n      \"productId\": \"1WRPJ90G84\",\n      \"parentProductId\": \"48M08PCD7Z\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"NNPKDR5RZS\",\n          \"quantityDescription\": \"1 kg x 2\",\n          \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 528,\n            \"offerPrice\": 348\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/4bd1ce82-99ba-4fab-a400-c0759d1a0323_15592_1.png\"\n        },\n        {\n          \"spinId\": \"0WF643CH0N\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 264,\n            \"offerPrice\": 174\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/4bd1ce82-99ba-4fab-a400-c0759d1a0323_15592_1.png\"\n        }\n      ],\n      \"productId\": \"B56Q568P16\",\n      \"parentProductId\": \"KNEBUVFTD6\",\n      \"isPromoted\": true\n    },\n    {\n      \"displayName\": \"Tata Sampann Unpolished Toor Dal (Arhar Dal)\",\n      \"brand\": \"Tata Sampann\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"7UXLV345SM\",\n          \"quantityDescription\": \"2 kg\",\n          \"displayName\": \"Tata Sampann Unpolished Toor Dal (Arhar Dal)\",\n          \"brandName\": \"Tata Sampann\",\n          \"price\": {\n            \"mrp\": 448,\n            \"offerPrice\": 378\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/8afa49f8-eafd-4041-81e4-ed8424be600e_7UXLV345SM_MN_16122025.png\"\n        }\n      ],\n      \"productId\": \"1J312R9LEE\",\n      \"parentProductId\": \"H4VXSCREPS\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"A2DRMW669N\",\n          \"quantityDescription\": \"500 g\",\n          \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 132,\n            \"offerPrice\": 90\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/f2a901bf-089b-4b79-ad16-37cd4036a24e_15591_1.png\"\n        }\n      ],\n      \"productId\": \"6465SQ9AMY\",\n      \"parentProductId\": \"WUD50JNHMM\",\n      \"isPromoted\": true\n    },\n    {\n      \"displayName\": \"Fortune Unpolished Arhar Dal\",\n      \"brand\": \"Fortune\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"GMD4IYICXT\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"Fortune Unpolished Arhar Dal\",\n          \"brandName\": \"Fortune\",\n          \"price\": {\n            \"mrp\": 249,\n            \"offerPrice\": 161\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/febb1757-f939-4c27-b641-742267e126c1_GMD4IYICXT_MN_15122025.png\"\n        }\n      ],\n      \"productId\": \"27CDSXYN5W\",\n      \"parentProductId\": \"UOA1IHCR9D\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"Supreme Harvest Urad Dal (Split)\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"2I5BQQQOC4\",\n          \"quantityDescription\": \"1 kg\",\n          \"displayName\": \"Supreme Harvest Urad Dal (Split)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 253,\n            \"offerPrice\": 154\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/31/198f87a3-f279-4159-bb7f-88c999d1c6e2_15597_1.png\"\n        }\n      ],\n      \"productId\": \"TF3NDHNAUP\",\n      \"parentProductId\": \"DRKEHP7QLW\",\n      \"isPromoted\": true\n    },\n    {\n      \"displayName\": \"Fortune Arhar Dal Unpolished Pouch\",\n      \"brand\": \"Fortune\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"O7UXTP2CNP\",\n          \"quantityDescription\": \"500 g\",\n          \"displayName\": \"Fortune Arhar Dal Unpolished Pouch\",\n          \"brandName\": \"Fortune\",\n          \"price\": {\n            \"mrp\": 129,\n            \"offerPrice\": 92\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/acec2ad0-ccd8-4e54-aa59-b4dfe6202728_O7UXTP2CNP_MN_15122025.png\"\n        },\n        {\n          \"spinId\": \"6YD2TY9JKG\",\n          \"quantityDescription\": \"500 g x 3\",\n          \"displayName\": \"Fortune Arhar Dal Unpolished Pouch\",\n          \"brandName\": \"Fortune\",\n          \"price\": {\n            \"mrp\": 387,\n            \"offerPrice\": 276\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/d480838ded02a98ddd030e83e8f0b38f\"\n        }\n      ],\n      \"productId\": \"DVGS3J4TAL\",\n      \"parentProductId\": \"05TI8DRODW\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"Supreme Harvest Chana Dal\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"83RITOBI6K\",\n          \"quantityDescription\": \"500 g x 2\",\n          \"displayName\": \"Supreme Harvest Chana Dal\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 188,\n            \"offerPrice\": 110\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/3/15/6974933a-0d36-4375-8bce-85de7f4c8e17_15580_1.png\"\n        },\n        {\n          \"spinId\": \"JF07G1G87S\",\n          \"quantityDescription\": \"500 g\",\n          \"displayName\": \"Supreme Harvest Chana Dal\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 94,\n            \"offerPrice\": 55\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/9/f17988d7-ddd9-4538-8c3d-e37440bf650e_15580_1.png\"\n        }\n      ],\n      \"productId\": \"SDCAOG87O0\",\n      \"parentProductId\": \"OOLL3XILZI\",\n      \"isPromoted\": true\n    },\n    {\n      \"displayName\": \"Tata Sampann Organic Toor Dal\",\n      \"brand\": \"Tata Sampann\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"8NPZUV7AHU\",\n          \"quantityDescription\": \"500 g\",\n          \"displayName\": \"Tata Sampann Organic Toor Dal\",\n          \"brandName\": \"Tata Sampann\",\n          \"price\": {\n            \"mrp\": 150,\n            \"offerPrice\": 122\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/15/80370bcc-f992-40fe-985e-fde9457fb04a_mn_bg_removed_AL10_72c7d215-7087-4ac5-b265-7921c1d0294c.png\"\n        }\n      ],\n      \"productId\": \"EC701GRHOA\",\n      \"parentProductId\": \"L6I7O30TT4\",\n      \"isPromoted\": false\n    },\n    {\n      \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n      \"brand\": \"Supreme Harvest\",\n      \"inStock\": true,\n      \"isAvail\": true,\n      \"variations\": [\n        {\n          \"spinId\": \"GGNKMUTGPX\",\n          \"quantityDescription\": \"2 kg\",\n          \"displayName\": \"Supreme Harvest Toor Dal (Arhar Dal)\",\n          \"brandName\": \"Supreme Harvest\",\n          \"price\": {\n            \"mrp\": 484,\n            \"offerPrice\": 360\n          },\n          \"isInStockAndAvailable\": true,\n          \"imageUrl\": \"https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/d50e4743-8641-487e-8299-0184b9657171_15593_1.png\"\n        }\n      ],\n      \"productId\": \"YEDZTK801D\",\n      \"parentProductId\": \"J1DP373DFM\",\n      \"isPromoted\": true\n    }\n  ]\n}"
+    }
+  ],
+  "structuredContent": {
+    "nextOffset": "1",
+    "products": [
+      {
+        "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "NNPKDR5RZS",
+            "quantityDescription": "1 kg x 2",
+            "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 528,
+              "offerPrice": 348
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/4bd1ce82-99ba-4fab-a400-c0759d1a0323_15592_1.png"
+          },
+          {
+            "spinId": "0WF643CH0N",
+            "quantityDescription": "1 kg",
+            "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 264,
+              "offerPrice": 174
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/4bd1ce82-99ba-4fab-a400-c0759d1a0323_15592_1.png"
+          }
+        ],
+        "productId": "B56Q568P16",
+        "parentProductId": "KNEBUVFTD6",
+        "isPromoted": false
+      },
+      {
+        "displayName": "Organic Tattva Arhar (Tur) Dal",
+        "brand": "organic tattva",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "4NYZ7TTTHR",
+            "quantityDescription": "500 g",
+            "displayName": "Organic Tattva Arhar (Tur) Dal",
+            "brandName": "organic tattva",
+            "price": {
+              "mrp": 135,
+              "offerPrice": 119
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/385df741-b734-4724-9df2-99cf5f1285ed_4NYZ7TTTHR_MN_16122025.png"
+          }
+        ],
+        "productId": "96Y134GXNY",
+        "parentProductId": "Z3R10V8KU7",
+        "isPromoted": true
+      },
+      {
+        "displayName": "Tata Sampann Unpolished Toor/Arhar Dal",
+        "brand": "Tata Sampann",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "LJKNLNZ8OB",
+            "quantityDescription": "1 kg x 3",
+            "displayName": "Tata Sampann Unpolished Toor/Arhar Dal",
+            "brandName": "Tata Sampann",
+            "price": {
+              "mrp": 732,
+              "offerPrice": 636
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/11/19/ee7bda94-246d-4314-b6f2-f00c7f3b4793_2628_1.png"
+          },
+          {
+            "spinId": "9U0SO8X0IJ",
+            "quantityDescription": "1 kg x 2",
+            "displayName": "Tata Sampann Unpolished Toor/Arhar Dal",
+            "brandName": "Tata Sampann",
+            "price": {
+              "mrp": 488,
+              "offerPrice": 424
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/11/19/ee7bda94-246d-4314-b6f2-f00c7f3b4793_2628_1.png"
+          },
+          {
+            "spinId": "20ZC326JM5",
+            "quantityDescription": "1 kg",
+            "displayName": "Tata Sampann Unpolished Toor/Arhar Dal",
+            "brandName": "Tata Sampann",
+            "price": {
+              "mrp": 244,
+              "offerPrice": 212
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/290757fa-e817-4831-a8cc-eb67c2b35198_20ZC326JM5_MN_15122025.png"
+          }
+        ],
+        "productId": "TVDSXRJGU0",
+        "parentProductId": "P92F6UNGFR",
+        "isPromoted": false
+      },
+      {
+        "displayName": "organic tattva Arhar Tur Dal",
+        "brand": "organic tattva",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "DDVC1FQDSK",
+            "quantityDescription": "1 kg x 2",
+            "displayName": "organic tattva Arhar Tur Dal",
+            "brandName": "organic tattva",
+            "price": {
+              "mrp": 540,
+              "offerPrice": 450
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/cnz0ffchcjyz0ikau3q5"
+          },
+          {
+            "spinId": "W37UC85T6J",
+            "quantityDescription": "1 kg",
+            "displayName": "organic tattva Arhar Tur Dal",
+            "brandName": "organic tattva",
+            "price": {
+              "mrp": 270,
+              "offerPrice": 225
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/8c07b1da-5e56-4a79-bb69-eb5e21ab8843_W37UC85T6J_MN_15122025.png"
+          }
+        ],
+        "productId": "UUNC5WR71Q",
+        "parentProductId": "Z3R10V8KU7",
+        "isPromoted": true
+      },
+      {
+        "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "A2DRMW669N",
+            "quantityDescription": "500 g",
+            "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 132,
+              "offerPrice": 90
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/f2a901bf-089b-4b79-ad16-37cd4036a24e_15591_1.png"
+          }
+        ],
+        "productId": "6465SQ9AMY",
+        "parentProductId": "WUD50JNHMM",
+        "isPromoted": false
+      },
+      {
+        "displayName": "Pro Nature Organic Tur Dal (Arhar)",
+        "brand": "Pro Nature Organic",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "3W7CK59AAA",
+            "quantityDescription": "500 g",
+            "displayName": "Pro Nature Organic Tur Dal (Arhar)",
+            "brandName": "Pro Nature Organic",
+            "price": {
+              "mrp": 176,
+              "offerPrice": 141
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/7f58e45f-95b6-4031-a807-984fd36976d8_3W7CK59AAA_MN_15122025.png"
+          }
+        ],
+        "productId": "HWL4CINXUV",
+        "parentProductId": "XOLGAB2SIM",
+        "isPromoted": true
+      },
+      {
+        "displayName": "Basic Toor Dal",
+        "brand": "Scootsy",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "PTK8USAIHH",
+            "quantityDescription": "1 kg x 2",
+            "displayName": "Basic Toor Dal",
+            "brandName": "",
+            "price": {
+              "mrp": 460,
+              "offerPrice": 296
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2024/10/3/7dc690f8-0ee2-48cd-8684-280b1c1512f6_72163_1.png"
+          },
+          {
+            "spinId": "YT2NIZ1BOF",
+            "quantityDescription": "1 kg",
+            "displayName": "Basic Toor Dal",
+            "brandName": "Scootsy",
+            "price": {
+              "mrp": 230,
+              "offerPrice": 148
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/31d52d84-1113-4345-bdc0-06c003315d1e_YT2NIZ1BOF_MN_16122025.png"
+          }
+        ],
+        "productId": "7DBAVWDSIQ",
+        "parentProductId": "4UBFHGWC9F",
+        "isPromoted": false
+      },
+      {
+        "displayName": "Supreme Harvest Chana Dal",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "OCOJ0J38TG",
+            "quantityDescription": "1 kg x 2",
+            "displayName": "Supreme Harvest Chana Dal",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 386,
+              "offerPrice": 222
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/2/23/3bfd68c7-d489-45c1-9832-d1a878f2e10b_15581_1.png"
+          },
+          {
+            "spinId": "OYTNZFFIYP",
+            "quantityDescription": "1 kg",
+            "displayName": "Supreme Harvest Chana Dal",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 193,
+              "offerPrice": 111
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/9/2f77480a-95ca-4e8f-bd2d-2ee94381e250_15581_1.png"
+          }
+        ],
+        "productId": "WTCWCNZEBC",
+        "parentProductId": "2UH9J95TUA",
+        "isPromoted": true
+      },
+      {
+        "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "GGNKMUTGPX",
+            "quantityDescription": "2 kg",
+            "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 484,
+              "offerPrice": 360
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/d50e4743-8641-487e-8299-0184b9657171_15593_1.png"
+          }
+        ],
+        "productId": "YEDZTK801D",
+        "parentProductId": "J1DP373DFM",
+        "isPromoted": false
+      },
+      {
+        "displayName": "Supreme Harvest Urad White Whole (Gota)",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "8RRYKPWLLZ",
+            "quantityDescription": "1 kg",
+            "displayName": "Supreme Harvest Urad White Whole (Gota)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 253,
+              "offerPrice": 154
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/31/1afe7589-e2ee-46de-acf3-7027b309b5f1_15600_1.png"
+          },
+          {
+            "spinId": "8DXNVW7SUT",
+            "quantityDescription": "500 g",
+            "displayName": "Supreme Harvest Urad White Whole (Gota)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 127,
+              "offerPrice": 89
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/31/e34f3d3d-2e18-49fc-bbda-3db7280c8f08_15599_1.png"
+          }
+        ],
+        "productId": "OIA3UC5RG2",
+        "parentProductId": "HN61FVHL9I",
+        "isPromoted": true
+      },
+      {
+        "displayName": "Tenali Double Horse Toor Dal",
+        "brand": "Tenali Double Horse",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "GXYNV985U8",
+            "quantityDescription": "1 kg x 2",
+            "displayName": "Tenali Double Horse Toor Dal",
+            "brandName": "Tenali Double Horse",
+            "price": {
+              "mrp": 420,
+              "offerPrice": 362
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/j49dbwzzfr4dtunobqni"
+          },
+          {
+            "spinId": "XUYCQ4VDJL",
+            "quantityDescription": "1 kg",
+            "displayName": "Tenali Double Horse Toor Dal",
+            "brandName": "Tenali Double Horse",
+            "price": {
+              "mrp": 210,
+              "offerPrice": 181
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/cda276c7-fcb2-42eb-9ebc-46306112700d_XUYCQ4VDJL_MN_16122025.png"
+          }
+        ],
+        "productId": "1WRPJ90G84",
+        "parentProductId": "48M08PCD7Z",
+        "isPromoted": false
+      },
+      {
+        "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "NNPKDR5RZS",
+            "quantityDescription": "1 kg x 2",
+            "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 528,
+              "offerPrice": 348
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/4bd1ce82-99ba-4fab-a400-c0759d1a0323_15592_1.png"
+          },
+          {
+            "spinId": "0WF643CH0N",
+            "quantityDescription": "1 kg",
+            "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 264,
+              "offerPrice": 174
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/4bd1ce82-99ba-4fab-a400-c0759d1a0323_15592_1.png"
+          }
+        ],
+        "productId": "B56Q568P16",
+        "parentProductId": "KNEBUVFTD6",
+        "isPromoted": true
+      },
+      {
+        "displayName": "Tata Sampann Unpolished Toor Dal (Arhar Dal)",
+        "brand": "Tata Sampann",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "7UXLV345SM",
+            "quantityDescription": "2 kg",
+            "displayName": "Tata Sampann Unpolished Toor Dal (Arhar Dal)",
+            "brandName": "Tata Sampann",
+            "price": {
+              "mrp": 448,
+              "offerPrice": 378
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/8afa49f8-eafd-4041-81e4-ed8424be600e_7UXLV345SM_MN_16122025.png"
+          }
+        ],
+        "productId": "1J312R9LEE",
+        "parentProductId": "H4VXSCREPS",
+        "isPromoted": false
+      },
+      {
+        "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "A2DRMW669N",
+            "quantityDescription": "500 g",
+            "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 132,
+              "offerPrice": 90
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/f2a901bf-089b-4b79-ad16-37cd4036a24e_15591_1.png"
+          }
+        ],
+        "productId": "6465SQ9AMY",
+        "parentProductId": "WUD50JNHMM",
+        "isPromoted": true
+      },
+      {
+        "displayName": "Fortune Unpolished Arhar Dal",
+        "brand": "Fortune",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "GMD4IYICXT",
+            "quantityDescription": "1 kg",
+            "displayName": "Fortune Unpolished Arhar Dal",
+            "brandName": "Fortune",
+            "price": {
+              "mrp": 249,
+              "offerPrice": 161
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/febb1757-f939-4c27-b641-742267e126c1_GMD4IYICXT_MN_15122025.png"
+          }
+        ],
+        "productId": "27CDSXYN5W",
+        "parentProductId": "UOA1IHCR9D",
+        "isPromoted": false
+      },
+      {
+        "displayName": "Supreme Harvest Urad Dal (Split)",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "2I5BQQQOC4",
+            "quantityDescription": "1 kg",
+            "displayName": "Supreme Harvest Urad Dal (Split)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 253,
+              "offerPrice": 154
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/31/198f87a3-f279-4159-bb7f-88c999d1c6e2_15597_1.png"
+          }
+        ],
+        "productId": "TF3NDHNAUP",
+        "parentProductId": "DRKEHP7QLW",
+        "isPromoted": true
+      },
+      {
+        "displayName": "Fortune Arhar Dal Unpolished Pouch",
+        "brand": "Fortune",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "O7UXTP2CNP",
+            "quantityDescription": "500 g",
+            "displayName": "Fortune Arhar Dal Unpolished Pouch",
+            "brandName": "Fortune",
+            "price": {
+              "mrp": 129,
+              "offerPrice": 92
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2025/12/16/acec2ad0-ccd8-4e54-aa59-b4dfe6202728_O7UXTP2CNP_MN_15122025.png"
+          },
+          {
+            "spinId": "6YD2TY9JKG",
+            "quantityDescription": "500 g x 3",
+            "displayName": "Fortune Arhar Dal Unpolished Pouch",
+            "brandName": "Fortune",
+            "price": {
+              "mrp": 387,
+              "offerPrice": 276
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d480838ded02a98ddd030e83e8f0b38f"
+          }
+        ],
+        "productId": "DVGS3J4TAL",
+        "parentProductId": "05TI8DRODW",
+        "isPromoted": false
+      },
+      {
+        "displayName": "Supreme Harvest Chana Dal",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "83RITOBI6K",
+            "quantityDescription": "500 g x 2",
+            "displayName": "Supreme Harvest Chana Dal",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 188,
+              "offerPrice": 110
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2025/3/15/6974933a-0d36-4375-8bce-85de7f4c8e17_15580_1.png"
+          },
+          {
+            "spinId": "JF07G1G87S",
+            "quantityDescription": "500 g",
+            "displayName": "Supreme Harvest Chana Dal",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 94,
+              "offerPrice": 55
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/6/9/f17988d7-ddd9-4538-8c3d-e37440bf650e_15580_1.png"
+          }
+        ],
+        "productId": "SDCAOG87O0",
+        "parentProductId": "OOLL3XILZI",
+        "isPromoted": true
+      },
+      {
+        "displayName": "Tata Sampann Organic Toor Dal",
+        "brand": "Tata Sampann",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "8NPZUV7AHU",
+            "quantityDescription": "500 g",
+            "displayName": "Tata Sampann Organic Toor Dal",
+            "brandName": "Tata Sampann",
+            "price": {
+              "mrp": 150,
+              "offerPrice": 122
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/ciw/2026/6/15/80370bcc-f992-40fe-985e-fde9457fb04a_mn_bg_removed_AL10_72c7d215-7087-4ac5-b265-7921c1d0294c.png"
+          }
+        ],
+        "productId": "EC701GRHOA",
+        "parentProductId": "L6I7O30TT4",
+        "isPromoted": false
+      },
+      {
+        "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+        "brand": "Supreme Harvest",
+        "inStock": true,
+        "isAvail": true,
+        "variations": [
+          {
+            "spinId": "GGNKMUTGPX",
+            "quantityDescription": "2 kg",
+            "displayName": "Supreme Harvest Toor Dal (Arhar Dal)",
+            "brandName": "Supreme Harvest",
+            "price": {
+              "mrp": 484,
+              "offerPrice": 360
+            },
+            "isInStockAndAvailable": true,
+            "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/NI_CATALOG/IMAGES/CIW/2026/3/27/d50e4743-8641-487e-8299-0184b9657171_15593_1.png"
+          }
+        ],
+        "productId": "YEDZTK801D",
+        "parentProductId": "J1DP373DFM",
+        "isPromoted": true
+      }
+    ]
+  }
+}
